@@ -63,6 +63,8 @@
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; header logo of https://www.hypon.com/ (https://www.hypon.com/static/en/img/83aaed4d-7e50-4e8d-9ebf-344ee0889848.png, 591x69, copied as is to assets/logo.png; www.hypontech.com redirects there); no terms, brand or press page found (privacy and cookie policies only, nothing on logos); holder read in the footer: COPYRIGHT 2024 ALL RESERVED BY HYPONTECH (no legal form given).
+
 - **SDK `^0.16.0`** (2026-10-27, migration wave 4): 0.16.0 is on npm since
   2026-10-25 (a stale npm cache said otherwise); it adds the ai, tts and music
   types; no effect here (`poll_frequency` unused). `keywords`, `countries`

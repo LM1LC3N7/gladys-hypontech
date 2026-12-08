@@ -65,3 +65,5 @@ copyright holder).
 Used as a reference for the choice of the values (per plant: the power, the
 lifetime energy as an ever-increasing total, the energy of the day; the
 account's username and password as the only settings). No code is copied.
+
+Hypontech and its logo are trademarks of Hypontech. This integration is unofficial and is not affiliated with, endorsed or sponsored by Hypontech.

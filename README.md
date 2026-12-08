@@ -30,3 +30,5 @@ npm run cover    # cover.png, 800 x 534, plain Node
 
 Apache-2.0 (see `LICENSE`). Logic ported from hyponcloud (MIT): see
 `THIRD_PARTY_NOTICES.md`.
+
+Hypontech and its logo are trademarks of Hypontech. This integration is unofficial and is not affiliated with, endorsed or sponsored by Hypontech.

@@ -124,3 +124,5 @@ the source).
   the click).
 - At most 10 plants and 100 inverters or batteries per plant are read.
 - No Bluetooth, no local access to the gateway.
+
+Hypontech and its logo are trademarks of Hypontech. This integration is unofficial and is not affiliated with, endorsed or sponsored by Hypontech.

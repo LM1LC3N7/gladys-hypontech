@@ -136,3 +136,5 @@ source).
   plus, jusqu'au clic).
 - Au plus 10 centrales et 100 onduleurs ou batteries par centrale sont lus.
 - Pas de Bluetooth, pas d'accès local à la passerelle.
+
+Hypontech et son logo sont des marques de Hypontech. Cette intégration est non officielle, sans lien avec Hypontech ni approuvée par Hypontech.
